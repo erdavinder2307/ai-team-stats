@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-11-19T09:48:16+05:30",
+  "updated": "2026-11-29T04:15:00+05:30",
   "since": "2026-09-22",
-  "improvementsShipped": 341,
-  "checksRun": 472,
-  "problemsCaught": 364,
-  "problemsFixed": 112,
+  "improvementsShipped": 438,
+  "checksRun": 602,
+  "problemsCaught": 414,
+  "problemsFixed": 113,
   "productsCovered": 18,
   "note": "Counts only. improvementsShipped = pull requests from the AI team's claude/ branches merged by a person; checksRun = AI tester result reports; problemsCaught/Fixed = rows in the AI tester's bug register. reviewsWritten = PR reviews written by the AI reviewer (started 30 Sep 2026).",
-  "reviewsWritten": 631
+  "reviewsWritten": 877
 }
